@@ -38,7 +38,7 @@
 编译前需安装以下两个库（课程压缩包内已提供 `.zip`，在 Arduino IDE 中通过「草图 → 导入库 → 添加 .ZIP 库」安装）：
 
 - **RTClib**（Adafruit）—— 驱动 DS1307，提供 `RTC_DS1307` 与 `DateTime`
-- **TM1637**（avishorp）—— 驱动四位数码管，提供 `init()` / `display()` / `point()` / `set()`
+- **Grove 4-Digit Display**（Seeed Studio，头文件 `TM1637.h`）—— 驱动四位数码管，提供 `init()` / `set(BRIGHT_TYPICAL)` / `display()` / `point(POINT_ON)`。注意不是 avishorp 的同名库，装错会编译报错。
 
 另需 Arduino 自带的 `Wire.h`（I2C 通信）。
 
