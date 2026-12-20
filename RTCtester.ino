@@ -3,7 +3,7 @@
 #include <TM1637.h>
 #define CLK 10          // TM1637 的 CLK 接 D10
 #define DIO 9           // TM1637 的 DIO 接 D9
-#define GROUP_NUM 5     // <-- 【请修改】改成你们组的实际组号
+#define GROUP_NUM 5     // 本组组号：5
 RTC_DS1307 rtc;
 TM1637 tm1637(CLK, DIO);
 void setup() {
